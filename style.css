@@ -763,6 +763,40 @@ img {
 
 @media (max-width: 650px) {
 
+    .nav-links {
+        position: absolute;
+
+        top: 65px;
+        left: 0;
+
+        width: 100%;
+
+        display: none;
+
+        flex-direction: column;
+        align-items: center;
+
+        gap: 20px;
+
+        padding: 25px;
+
+        background: #080b12;
+
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
     .section {
         padding: 70px 0;
     }
